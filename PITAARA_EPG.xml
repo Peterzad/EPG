@@ -1,0 +1,501 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv generator-info-name="Fora d.o.o.">
+  <channel id="Pitaara">
+    <display-name lang="en">Pitaara</display-name>
+  </channel>
+  <programme start="20260518000000 +0000" stop="20260518010000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260518010000 +0000" stop="20260518033000 +0000" channel="Pitaara">
+    <title lang="en">Movie Brunch-Chida Vichara Ki Kare</title>
+    <desc lang="en">Starcast-Upma Sharma,Navi Arora,Rupinder Rupi,Honey Mattu,Raavi Kaur Ball,Balraj Sidhu,Parminder Singh,Mugdha Ahluwalia,Randeep Bhangu,Ranjivan Singh</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260518033000 +0000" stop="20260518060000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260518060000 +0000" stop="20260518070000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260518070000 +0000" stop="20260518080000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Prog</category>
+  </programme>
+  <programme start="20260518080000 +0000" stop="20260518090000 +0000" channel="Pitaara">
+    <title lang="en">MORNIG HIT BEATS</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260518090000 +0000" stop="20260518120000 +0000" channel="Pitaara">
+    <title lang="en">Movie Morning-Tenu Ghodi Kinney Chadaya</title>
+    <desc lang="en">Starcast-Harby sangha, Raavi kaur bal, Raj Dhaliwal, Mahabir Bhullar, Gurinder Makna, Gurpreet Toti,Parminder Gill, Gurshaan, Saihaj Sidhu</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260518120000 +0000" stop="20260518123000 +0000" channel="Pitaara">
+    <title lang="en">Kaato Kaahto</title>
+    <desc lang="en">Entertainment</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260518123000 +0000" stop="20260518153000 +0000" channel="Pitaara">
+    <title lang="en">Movie Brunch-Bapu Ni Manda Mera</title>
+    <desc lang="en">Starcast-Karamjit Anmol, Sruishty Mann, Sardar Sohi, Sanju Solanki, Anita Sabdeesh, Gurpreet Bhangu, Deedar Gill, Rimson Kaur, Malkit Rauni </desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260518153000 +0000" stop="20260518160000 +0000" channel="Pitaara">
+    <title lang="en">Pitaara’ s  Billboard</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260518160000 +0000" stop="20260518190000 +0000" channel="Pitaara">
+    <title lang="en">Movie Maitnee-Laavaan Phere</title>
+    <desc lang="en">Starcast-Roshan Prince, Rubina Bajwa, Gurpreet Guggi</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260518190000 +0000" stop="20260518193000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260518193000 +0000" stop="20260518200000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260518200000 +0000" stop="20260518230000 +0000" channel="Pitaara">
+    <title lang="en">Ghaint Filma-Gaddi Jaandi Ae Chalaangaan Maardi</title>
+    <desc lang="en">Starcast-Ammy Virk, Binnu Dhillon, Jaswinder Bhalla, BN Sharma, Jasmin Bajwa, Maahi Sharma, Hardeep Gill, Malkeet Rauni, Honey Mattu, Seema Kaushal</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260518230000 +0000" stop="20260519000000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260519000000 +0000" stop="20260519010000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260519010000 +0000" stop="20260519033000 +0000" channel="Pitaara">
+    <title lang="en">Movie Brunch-Ucha Pind</title>
+    <desc lang="en">Starcast-Navdeep Kaler, Poonam Sood, Sardar Sohi , Ashish Duggal, Hobby Dhaliwal , Mukul Dev, Suvinder Vicky,  Rahul Jungral, Lakha Lehri</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260519033000 +0000" stop="20260519060000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260519060000 +0000" stop="20260519070000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260519070000 +0000" stop="20260519080000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Prog</category>
+  </programme>
+  <programme start="20260519080000 +0000" stop="20260519090000 +0000" channel="Pitaara">
+    <title lang="en">MORNIG HIT BEATS</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260519090000 +0000" stop="20260519120000 +0000" channel="Pitaara">
+    <title lang="en">Movie Morning-Chor Dil</title>
+    <desc lang="en">Starcast-Jagjeet Sandhu, Fida, Rana Jung Bahadur,Vicky Kodu,Amjad Rana,Ravinder Mand,Daman Sandhu,Gurchet Chitarkar Vijay Singh, Nirbahai Dhaliwal, Charanjeet Sandhu &amp; Neha Grewal</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260519120000 +0000" stop="20260519123000 +0000" channel="Pitaara">
+    <title lang="en">Kaato Kaahto</title>
+    <desc lang="en">Entertainment</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260519123000 +0000" stop="20260519153000 +0000" channel="Pitaara">
+    <title lang="en">Movie Brunch-Blue Van</title>
+    <desc lang="en">Starcast-Ravinder Grewal,Aman Sandhu,Ravinder Mand,Raj Dhaliwal,Dilawar Sidhu,Gurpreet Toti,Balwinder Begowal,Daljit Shahi,Jodha,Maninder Velly</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260519153000 +0000" stop="20260519160000 +0000" channel="Pitaara">
+    <title lang="en">Pitaara’ s  Billboard</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260519160000 +0000" stop="20260519190000 +0000" channel="Pitaara">
+    <title lang="en">Movie Maitnee-Rose Rosy Te Gulab</title>
+    <desc lang="en">Starcast-Gurnam Bhullar, Maahi Sharma, Pranjal Dahiya, Harby Sangha, Amrit Amby, Sharan TokraTV, Naseem Vicky, Anita Shabdeesh</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260519190000 +0000" stop="20260519200000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260519200000 +0000" stop="20260519230000 +0000" channel="Pitaara">
+    <title lang="en">Ghaint Filma-Khaao Piyo Aish Karo</title>
+    <desc lang="en">Starcast-Tarsem Jassar, Ranjit Bawa, Gurbaaz Singh, Jasmin Bajwa, Prabh Grewal, Aditi Aarya, Hardeep Gill</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260519230000 +0000" stop="20260520000000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260520000000 +0000" stop="20260520010000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260520010000 +0000" stop="20260520033000 +0000" channel="Pitaara">
+    <title lang="en">Movie Brunch-Teriya Meriya Hera Pheriyan</title>
+    <desc lang="en">Starcast-Jaswinder Bhalla, Harby Sangha, Yograj Singh, Anita Devgan, Mintu Kapa, Upasana Singh, Rana Jung Bahadur, Shashi Kiran, Karan Sandhawalia &amp; Anu Singh</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260520033000 +0000" stop="20260520060000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260520060000 +0000" stop="20260520070000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260520070000 +0000" stop="20260520080000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Prog</category>
+  </programme>
+  <programme start="20260520080000 +0000" stop="20260520090000 +0000" channel="Pitaara">
+    <title lang="en">MORNIG HIT BEATS</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260520090000 +0000" stop="20260520120000 +0000" channel="Pitaara">
+    <title lang="en">Movie Morning-Vekhi Ja Chhedi Na</title>
+    <desc lang="en">Starcast-Karamjit Anmol, Simar Khaira, Love Gill, Gurmeet Saajan, Jatinder Kaur, Mahabir Bhullar, Rupinder Rupi, Parkash Gadhu</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260520120000 +0000" stop="20260520123000 +0000" channel="Pitaara">
+    <title lang="en">Kaato Kaahto</title>
+    <desc lang="en">Entertainment</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260520123000 +0000" stop="20260520153000 +0000" channel="Pitaara">
+    <title lang="en">Movie Brunch-Daddy Samjheya Karo</title>
+    <desc lang="en">Starcast-Jaswinder Bhalla, Babbal Rai, Saira, Arsh Kahlon, Dilawar Sidhu, Akshita Sharma, Chandan Gill &amp; Smeep Kang</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260520153000 +0000" stop="20260520160000 +0000" channel="Pitaara">
+    <title lang="en">Pitaara’ s  Billboard</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260520160000 +0000" stop="20260520190000 +0000" channel="Pitaara">
+    <title lang="en">Movie Maitnee-Mr &amp; Mrs 420</title>
+    <desc lang="en">Starcast-Yuvraj Hans, Babbal Rai, Jassi Gill, Binnu Dhillon, Jaswinder Bhalla</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260520190000 +0000" stop="20260520200000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260520200000 +0000" stop="20260520230000 +0000" channel="Pitaara">
+    <title lang="en">Ghaint Filma-Akaal</title>
+    <desc lang="en">Starcast-Gippy Grewal,Nimrat Khaira,Nikitin Dheer,Gurpreet Ghuggi</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260520230000 +0000" stop="20260521000000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260521000000 +0000" stop="20260521010000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260521010000 +0000" stop="20260521033000 +0000" channel="Pitaara">
+    <title lang="en">Movie Brunch-Pind America</title>
+    <desc lang="en">Starcast-Aman Noori , BK Singh Rakhra, Bhinda Aujla, Preeto Sawhney, Master Suhel Sidhu, Kamaljit Neeru</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260521033000 +0000" stop="20260521060000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260521060000 +0000" stop="20260521070000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260521070000 +0000" stop="20260521080000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Prog</category>
+  </programme>
+  <programme start="20260521080000 +0000" stop="20260521090000 +0000" channel="Pitaara">
+    <title lang="en">MORNIG HIT BEATS</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260521090000 +0000" stop="20260521120000 +0000" channel="Pitaara">
+    <title lang="en">Movie Morning-Chidiyan Da Chamba</title>
+    <desc lang="en">Starcast-Amyra Dastur, Sharan Kaur,Balwinder Bullet,Shivjot</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260521120000 +0000" stop="20260521123000 +0000" channel="Pitaara">
+    <title lang="en">Kaato Kaahto</title>
+    <desc lang="en">Entertainment</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260521123000 +0000" stop="20260521153000 +0000" channel="Pitaara">
+    <title lang="en">Movie Brunch-Jee Ve Sohneya Jee</title>
+    <desc lang="en">Starcast-Imran Abbas, Simi Chahl, Mintu Kapa, Udaya Vakati, Brian Shaw, Aman Bal, Swaraj Sandhu</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260521153000 +0000" stop="20260521160000 +0000" channel="Pitaara">
+    <title lang="en">Pitaara’ s  Billboard</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260521160000 +0000" stop="20260521190000 +0000" channel="Pitaara">
+    <title lang="en">Movie Maitnee-Meri Pyari Daadi</title>
+    <desc lang="en">Starcast-Nirmal Rishi, Fatehveer Singh, Sukhi Chahal, Fateh Siyan, Jarnail Singh, Baljinder Kaur, Manpreet Mani</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260521190000 +0000" stop="20260521200000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260521200000 +0000" stop="20260521230000 +0000" channel="Pitaara">
+    <title lang="en">Ghaint Filma-Ni Main Sass Kutni 2</title>
+    <desc lang="en">Starcast-Anita Devgan, Nirmal Rishi, Gurpreet Ghuggi, Karamjit Anmol, Mehtab Virk, Tanvi Nagi, Harby Sangha, Shivinder Mahal, Nisha Bano</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260521230000 +0000" stop="20260522000000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260522000000 +0000" stop="20260522010000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260522010000 +0000" stop="20260522033000 +0000" channel="Pitaara">
+    <title lang="en">Movie Brunch-Aatishbaazi Ishq</title>
+    <desc lang="en">Starcast-Mahie Gill, Roshan Prince, Kulbhushan Kharbanda, B.N. Sharma, Tanya Abrol</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260522033000 +0000" stop="20260522060000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260522060000 +0000" stop="20260522070000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260522070000 +0000" stop="20260522080000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Prog</category>
+  </programme>
+  <programme start="20260522080000 +0000" stop="20260522090000 +0000" channel="Pitaara">
+    <title lang="en">MORNIG HIT BEATS</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260522090000 +0000" stop="20260522120000 +0000" channel="Pitaara">
+    <title lang="en">Movie Morning-Minda Lalari</title>
+    <desc lang="en">Starcast-Ravinder Grewal,Jaanvir Kaur,Fateh Partap Singh,Sukhdev Barnala,Jasbir Gill,Pawan Dhiman,Mohanti Sharma,Buta Grari,Parveen Bani,Gurpreet Gholi,Paramjit Shital,Amanpreet</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260522120000 +0000" stop="20260522123000 +0000" channel="Pitaara">
+    <title lang="en">Kaato Kaahto</title>
+    <desc lang="en">Entertainment</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260522123000 +0000" stop="20260522153000 +0000" channel="Pitaara">
+    <title lang="en">Movie Brunch-Munda Rockstar</title>
+    <desc lang="en">Starcast-Yuvraaj Hans, Aditi Aarya, Mohammad Nazim, Pritam Pyaare, Satyajeet Puri, Gurchet Chitarkar, Gama Sidhu, Ranveer Wadhawan </desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260522153000 +0000" stop="20260522160000 +0000" channel="Pitaara">
+    <title lang="en">Pitaara’ s  Billboard</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260522160000 +0000" stop="20260522190000 +0000" channel="Pitaara">
+    <title lang="en">Movie Maitnee-Rabb Da Radio 2</title>
+    <desc lang="en">Starcast-Tarsem Jassar, Simi Chahal, BN Sharma, Avtar Gill, Nirmal Rishi,jagjeet Sandhu, Harby Sanga, Gurpreet Bhangu, Shivandra Mahal, Sunita Dhir,Tania</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260522190000 +0000" stop="20260522200000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260522200000 +0000" stop="20260522230000 +0000" channel="Pitaara">
+    <title lang="en">Ghaint Filma-Daaru Na Peenda Hove</title>
+    <desc lang="en">Starcast-Amrinder Gill, Zafri Khaan, Sohaila Kaur, Pukhraj Sandhu, Pinnu Sekhon, Naina Batra</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260522230000 +0000" stop="20260523000000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260523000000 +0000" stop="20260523010000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260523010000 +0000" stop="20260523033000 +0000" channel="Pitaara">
+    <title lang="en">Movie Brunch-Hawa</title>
+    <desc lang="en">Starcast-Gurjazz, Hashneen Chauhan, Honey Mattu, Kumar Ajay, Rashmi Pathak, Abrar Ahmed</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260523033000 +0000" stop="20260523060000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260523060000 +0000" stop="20260523070000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260523070000 +0000" stop="20260523080000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Prog</category>
+  </programme>
+  <programme start="20260523080000 +0000" stop="20260523090000 +0000" channel="Pitaara">
+    <title lang="en">MORNIG HIT BEATS</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260523090000 +0000" stop="20260523120000 +0000" channel="Pitaara">
+    <title lang="en">Movie Morning-Tabaah</title>
+    <desc lang="en">Starcast-Parmish Verma,Wamiqa Gabbi,Dheeraj Kumar,Kanwaljit Singh,Kavi Singh,Harman Brar,Deepak Narang</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260523120000 +0000" stop="20260523123000 +0000" channel="Pitaara">
+    <title lang="en">Kaato Kaahto</title>
+    <desc lang="en">Entertainment</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260523123000 +0000" stop="20260523153000 +0000" channel="Pitaara">
+    <title lang="en">Movie Brunch-Channo</title>
+    <desc lang="en">Starcast-Neeru bajwa, Jassi Gill, Binnu Dhillon</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260523153000 +0000" stop="20260523160000 +0000" channel="Pitaara">
+    <title lang="en">Pitaara’ s  Billboard</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260523160000 +0000" stop="20260523190000 +0000" channel="Pitaara">
+    <title lang="en">Movie Maitnee-Welcome Jija Ji</title>
+    <desc lang="en">Starcast-Smeep Kang, Navdeep Kaller, Jagdeep Warring, Pawan Johal, Param Grewal, Molina Sodhi, Seema Kaushal</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260523190000 +0000" stop="20260523200000 +0000" channel="Pitaara">
+    <title lang="en">Strings of Punjab</title>
+    <desc lang="en">Entertainment</desc>
+    <category lang="en">Prog</category>
+  </programme>
+  <programme start="20260523200000 +0000" stop="20260523230000 +0000" channel="Pitaara">
+    <title lang="en">Ghaint Filma-Yamla</title>
+    <desc lang="en">Starcast-Rajvir Jawanda,Navneet Kaur Dhillon,Gurpreet Ghuggi,Dheeraj Kumar,Raghveer boli</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260523230000 +0000" stop="20260524000000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260524000000 +0000" stop="20260524010000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260524010000 +0000" stop="20260524033000 +0000" channel="Pitaara">
+    <title lang="en">Movie Brunch-Mansooba</title>
+    <desc lang="en">Starcast-Rana Ranbir, Sardar Sohi, Navdeep Singh, Manjot Dhillon, Rajveer </desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260524033000 +0000" stop="20260524060000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260524060000 +0000" stop="20260524070000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260524070000 +0000" stop="20260524080000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Prog</category>
+  </programme>
+  <programme start="20260524080000 +0000" stop="20260524090000 +0000" channel="Pitaara">
+    <title lang="en">MORNIG HIT BEATS</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260524090000 +0000" stop="20260524120000 +0000" channel="Pitaara">
+    <title lang="en">Movie Morning-Pind Aala School</title>
+    <desc lang="en">Starcast-Nirmal Rishi, Golis Majhewala, Gurteg Gurl, Mishti Kaur, Sanju Solanki, Malkeet Rauni, Ravinder Mand, Randeep Bhangu, Fater Siyan, Tata Benipal, Bunty Dhillon</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260524120000 +0000" stop="20260524123000 +0000" channel="Pitaara">
+    <title lang="en">Kaato Kaahto</title>
+    <desc lang="en">Entertainment</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260524123000 +0000" stop="20260524153000 +0000" channel="Pitaara">
+    <title lang="en">Movie Brunch-Akaal</title>
+    <desc lang="en">Starcast-Gippy Grewal,Nimrat Khaira,Nikitin Dheer,Gurpreet Ghuggi</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260524153000 +0000" stop="20260524160000 +0000" channel="Pitaara">
+    <title lang="en">Pitaara’ s  Billboard</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20260524160000 +0000" stop="20260524190000 +0000" channel="Pitaara">
+    <title lang="en">Movie Maitnee-Alzheimer</title>
+    <desc lang="en">Starcast-Bhinda Aujla, Prateek Singh Rai, Malkit Rauni, Ashok Tangri, Surbhi Mahendru, Puneet Kaur, Harman Bhullar, Raj Sandhu, Gaurav Setia, Maandeep Saklani. Sukhbir Mangat, Dalwinder Singh, Gurri</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260524190000 +0000" stop="20260524200000 +0000" channel="Pitaara">
+    <title lang="en">Strings of Punjab</title>
+    <desc lang="en">Entertainment</desc>
+    <category lang="en">Prog</category>
+  </programme>
+  <programme start="20260524200000 +0000" stop="20260524230000 +0000" channel="Pitaara">
+    <title lang="en">Ghaint Filma-Madhaniyan</title>
+    <desc lang="en">Starcast-Dev Kharoud,Neeru Bajwa,Nav Bajwa,Gurpreet Ghuggi,Karamjit Anmol</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20260524230000 +0000" stop="20260525000000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <category lang="en">Music</category>
+  </programme>
+</tv>
